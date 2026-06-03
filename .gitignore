@@ -1,0 +1,49 @@
+# Build outputs
+/Debug/
+/Release/
+/MDK-ARM/STM32H563_MPU6050/
+/MDK-ARM/*.uvguix.*
+
+# Object files and build artifacts
+*.o
+*.d
+*.elf
+*.axf
+*.map
+*.list
+*.bin
+*.hex
+*.su
+*.cyclo
+*.lnp
+*.dep
+*.build_log.htm
+
+# IDE and editor configs
+/.vscode/
+/.settings/
+/.cproject
+/.project
+/.mxproject
+*.launch
+*.uvoptx
+*.uvguix.*
+
+# AI tool internals
+/.claude/
+/.qoder/
+
+# Temporary files
+/.tmp-*
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated documents
+*.pdf
+
+# Real calibration data (use data/bias_example.csv instead)
+*.xlsx

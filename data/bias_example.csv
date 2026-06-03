@@ -1,0 +1,32 @@
+# Example Gyroscope Bias Calibration Data
+# This is synthetic example data for reference only.
+# Real calibration values will vary per unit and environment.
+#
+# Columns:
+#   timestamp_ms  - Sample timestamp (ms)
+#   gyro_x_dps    - X-axis gyroscope reading (deg/s)
+#   gyro_y_dps    - Y-axis gyroscope reading (deg/s)
+#   temperature_c - IMU temperature (degC)
+#
+# Conditions: Static, room temperature (~25C)
+timestamp_ms,gyro_x_dps,gyro_y_dps,temperature_c
+0,-4.521,0.142,25.3
+10,-4.538,0.131,25.3
+20,-4.555,0.148,25.3
+30,-4.542,0.129,25.3
+40,-4.567,0.155,25.3
+50,-4.551,0.138,25.4
+60,-4.529,0.145,25.4
+70,-4.563,0.133,25.4
+80,-4.548,0.151,25.4
+90,-4.556,0.127,25.4
+100,-4.541,0.143,25.4
+110,-4.559,0.136,25.4
+120,-4.533,0.149,25.4
+130,-4.562,0.131,25.4
+140,-4.547,0.154,25.4
+150,-4.553,0.139,25.5
+160,-4.538,0.146,25.5
+170,-4.561,0.133,25.5
+180,-4.544,0.148,25.5
+190,-4.557,0.137,25.5
